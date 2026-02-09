@@ -1,15 +1,82 @@
 @import "tailwindcss";
 @plugin "daisyui";
 
-/* // FONT  */
+/* Dark / Focus Mode */
+:root {
+  --bg: #111827;
+  --header-bg: #1F2937;
+  --card-bg: #1F2937;
+  --primary: #60A5FA;
+  --secondary: #34D399;
+  --accent: #818CF8;
+  --neutral-text: #F3F4F6;
+  --secondary-text: #D1D5DB;
+  --info: #22D3EE;
+  --success: #34D399;
+  --warning: #FBBF24;
+  --error: #F43F5E;
 
+  /* Global background */
+  background-color: var(--bg);
+  color: var(--neutral-text);
+}
 
+/* Font */
 .ourFont {
   font-family: "Inter", sans-serif;
   font-optical-sizing: auto;
   font-style: normal;
 }
 
-.buttom-shadow {
+/* Buttons */
+.bottom-shadow {
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.header-bg {
+  background-color: var(--header-bg);
+}
+
+/* Card */
+.card-bg {
+  background-color: var(--card-bg);
+  color: var(--neutral-text);
+}
+
+/* Text colors */
+.text-primary {
+  color: var(--primary);
+}
+
+.text-secondary {
+  color: var(--secondary);
+}
+
+.text-accent {
+  color: var(--accent);
+}
+
+.text-info {
+  color: var(--info);
+}
+
+.text-success {
+  color: var(--success);
+}
+
+.text-warning {
+  color: var(--warning);
+}
+
+.text-error {
+  color: var(--error);
+}
+
+.text-neutral {
+  color: var(--neutral-text);
+}
+
+.text-secondary-text {
+  color: var(--secondary-text);
 }
