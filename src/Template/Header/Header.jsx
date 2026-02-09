@@ -11,9 +11,9 @@ export default function Header() {
     <div className="flex h-16 items-center justify-between">
       
       {/* Left: Logo */}
-      <div data-aos="fade-up-right" className="animate-fadeIn flex items-center gap-2">
+      <Link to={"/"} data-aos="fade-up-right" className="animate-fadeIn flex items-center gap-2">
         <span className="text-xl font-bold text-primary neutral-text">StudyCircle</span>
-      </div>
+      </Link>
 
       {/* Center: Search (hidden on mobile) */}
       <div className="hidden md:flex flex-1 justify-center px-6">
